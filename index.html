@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Certificate Showcase - Gaurav Patil</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-content fade-in">
+            <h1 class="hero-title">Professional Certifications</h1>
+            <p class="hero-description">Showcasing my journey of continuous learning and professional development</p>
+            <a href="#certificates" class="cta-button">View Certificates</a>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll Down</span>
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <h2 class="section-title slide-in">About This Portfolio</h2>
+            <div class="about-content">
+                <p>Welcome to my certificate showcase! This portfolio represents my commitment to continuous learning and professional development. Each certificate demonstrates skills and knowledge acquired through various courses, workshops, and training programs.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certificates Section -->
+    <section id="certificates" class="certificates-section">
+        <div class="container">
+            <h2 class="section-title">My Certificates</h2>
+            <p class="section-subtitle">Click on any certificate to view it in full size</p>
+            
+            <div class="certificates-grid">
+                <!-- Certificate Card 1 -->
+                <div class="certificate-card fade-in-up" data-aos="fade-up" data-aos-delay="100">
+                    <div class="certificate-image-wrapper">
+                        <img src="assets/certificates/cert-01.png" alt="Certificate 1" class="certificate-image" loading="lazy">
+                        <div class="certificate-overlay">
+                            <button class="view-btn" onclick="openModal('assets/certificates/cert-01.png', 'Professional Certificate')">View Certificate</button>
+                        </div>
+                    </div>
+                    <div class="certificate-info">
+                        <h3>Professional Certificate</h3>
+                        <p class="certificate-issuer">Certification Authority</p>
+                        <div class="certificate-tags">
+                            <span class="tag">Verified</span>
+                            <span class="tag">2024</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Certificate Card 2 -->
+                <div class="certificate-card fade-in-up" data-aos="fade-up" data-aos-delay="200">
+                    <div class="certificate-image-wrapper">
+                        <img src="assets/certificates/cert-02.png" alt="Hack2Skill Certificate" class="certificate-image" loading="lazy">
+                        <div class="certificate-overlay">
+                            <button class="view-btn" onclick="openModal('assets/certificates/cert-02.png', 'Hack2Skill Certificate')">View Certificate</button>
+                        </div>
+                    </div>
+                    <div class="certificate-info">
+                        <h3>Hack2Skill Certificate</h3>
+                        <p class="certificate-issuer">Hack2Skill</p>
+                        <div class="certificate-tags">
+                            <span class="tag">Hackathon</span>
+                            <span class="tag">2024</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Certificate Card 3 -->
+                <div class="certificate-card fade-in-up" data-aos="fade-up" data-aos-delay="300">
+                    <div class="certificate-image-wrapper">
+                        <img src="assets/certificates/cert-03.png" alt="Achievement Certificate" class="certificate-image" loading="lazy">
+                        <div class="certificate-overlay">
+                            <button class="view-btn" onclick="openModal('assets/certificates/cert-03.png', 'Achievement Certificate')">View Certificate</button>
+                        </div>
+                    </div>
+                    <div class="certificate-info">
+                        <h3>Achievement Certificate</h3>
+                        <p class="certificate-issuer">Educational Institution</p>
+                        <div class="certificate-tags">
+                            <span class="tag">Achievement</span>
+                            <span class="tag">2024</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Certificate Card 4 -->
+                <div class="certificate-card fade-in-up" data-aos="fade-up" data-aos-delay="400">
+                    <div class="certificate-image-wrapper">
+                        <img src="assets/certificates/cert-04.png" alt="Training Certificate" class="certificate-image" loading="lazy">
+                        <div class="certificate-overlay">
+                            <button class="view-btn" onclick="openModal('assets/certificates/cert-04.png', 'Training Certificate')">View Certificate</button>
+                        </div>
+                    </div>
+                    <div class="certificate-info">
+                        <h3>Training Certificate</h3>
+                        <p class="certificate-issuer">Training Program</p>
+                        <div class="certificate-tags">
+                            <span class="tag">Training</span>
+                            <span class="tag">2024</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Certificate Card 5 -->
+                <div class="certificate-card fade-in-up" data-aos="fade-up" data-aos-delay="500">
+                    <div class="certificate-image-wrapper">
+                        <img src="assets/certificates/cert-05.png" alt="Completion Certificate" class="certificate-image" loading="lazy">
+                        <div class="certificate-overlay">
+                            <button class="view-btn" onclick="openModal('assets/certificates/cert-05.png', 'Completion Certificate')">View Certificate</button>
+                        </div>
+                    </div>
+                    <div class="certificate-info">
+                        <h3>Completion Certificate</h3>
+                        <p class="certificate-issuer">Course Provider</p>
+                        <div class="certificate-tags">
+                            <span class="tag">Course</span>
+                            <span class="tag">2024</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Certificate Card 6 -->
+                <div class="certificate-card fade-in-up" data-aos="fade-up" data-aos-delay="600">
+                    <div class="certificate-image-wrapper">
+                        <img src="assets/certificates/cert-06.jpg" alt="Excellence Certificate" class="certificate-image" loading="lazy">
+                        <div class="certificate-overlay">
+                            <button class="view-btn" onclick="openModal('assets/certificates/cert-06.jpg', 'Excellence Certificate')">View Certificate</button>
+                        </div>
+                    </div>
+                    <div class="certificate-info">
+                        <h3>Excellence Certificate</h3>
+                        <p class="certificate-issuer">Recognition Body</p>
+                        <div class="certificate-tags">
+                            <span class="tag">Excellence</span>
+                            <span class="tag">2024</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Certificate Card 7 -->
+                <div class="certificate-card fade-in-up" data-aos="fade-up" data-aos-delay="700">
+                    <div class="certificate-image-wrapper">
+                        <img src="assets/certificates/cert-07.jpg" alt="Professional Development" class="certificate-image" loading="lazy">
+                        <div class="certificate-overlay">
+                            <button class="view-btn" onclick="openModal('assets/certificates/cert-07.jpg', 'Professional Development')">View Certificate</button>
+                        </div>
+                    </div>
+                    <div class="certificate-info">
+                        <h3>Professional Development</h3>
+                        <p class="certificate-issuer">Development Program</p>
+                        <div class="certificate-tags">
+                            <span class="tag">Development</span>
+                            <span class="tag">2024</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="contact-description">Interested in collaborating or learning more about my certifications?</p>
+            <div class="contact-buttons">
+                <a href="mailto:your.email@example.com" class="contact-btn">Send Email</a>
+                <a href="https://linkedin.com/in/yourprofile" class="contact-btn" target="_blank">LinkedIn</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Gaurav Patil. All rights reserved.</p>
+            <p class="footer-subtitle">Built with passion for continuous learning</p>
+        </div>
+    </footer>
+
+    <!-- Certificate Modal -->
+    <div id="certificateModal" class="modal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal()">&times;</button>
+            <img id="modalImage" src="" alt="" class="modal-image">
+            <div class="modal-title" id="modalTitle"></div>
+            <div class="modal-actions">
+                <a id="downloadLink" href="" download class="modal-btn">Download</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- AI Chatbot -->
+    <div class="chatbot-container" id="chatbot">
+        <div class="chatbot-header">
+            <div class="chatbot-title">
+                <span class="bot-icon">🤖</span>
+                <span>Certificate Assistant</span>
+            </div>
+            <button class="chatbot-toggle" id="chatbotToggle">_</button>
+        </div>
+        <div class="chatbot-body" id="chatbotBody">
+            <div class="chatbot-messages" id="chatbotMessages">
+                <div class="bot-message">
+                    <p>Hi! I'm your certificate assistant. How can I help you today?</p>
+                    <div class="quick-suggestions">
+                        <button class="suggestion-btn" onclick="handleSuggestion('certificates')">View Certificates</button>
+                        <button class="suggestion-btn" onclick="handleSuggestion('achievements')">Achievements</button>
+                        <button class="suggestion-btn" onclick="handleSuggestion('contact')">Contact</button>
+                    </div>
+                </div>
+            </div>
+            <div class="chatbot-input-container">
+                <input type="text" class="chatbot-input" id="chatbotInput" placeholder="Type your message... (Press Esc to close)">
+                <button class="chatbot-send" id="chatbotSend">Send</button>
+            </div>
+        </div>
+    </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>

@@ -1,0 +1,25 @@
+{
+  "name": "certificate-portfolio",
+  "version": "1.0.0",
+  "description": "A modern, retro-monochrome aesthetic website to showcase professional certificates",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "deploy": "netlify deploy --prod",
+    "dev": "npx http-server -p 8000 -o"
+  },
+  "keywords": [
+    "portfolio",
+    "certificates",
+    "showcase",
+    "retro",
+    "monochrome"
+  ],
+  "author": "Gaurav Patil",
+  "license": "MIT",
+  "devDependencies": {},
+  "repository": {
+    "type": "git",
+    "url": "your-repository-url"
+  }
+}
