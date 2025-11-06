@@ -3,32 +3,51 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Certificate Showcase - Gaurav Patil</title>
+    <title>Gaurav Patil - Certificate Portfolio</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">Gaurav Patil</div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#certificates" class="nav-link">Achievements</a></li>
+                <li><a href="#contact" class="nav-link">Experience</a></li>
+            </ul>
+        </div>
+    </nav>
+
     <!-- Hero Section -->
-    <section id="hero" class="hero">
+    <section id="home" class="hero">
         <div class="hero-content fade-in">
-            <h1 class="hero-title">Professional Certifications</h1>
-            <p class="hero-description">Showcasing my journey of continuous learning and professional development</p>
-            <a href="#certificates" class="cta-button">View Certificates</a>
+            <h1 class="hero-greeting">Gaurav Patil</h1>
+            <h2 class="hero-title">I am a <span class="highlight">Backend Developer & AI/ML Engineer</span></h2>
+            <p class="hero-description">I create innovative AI applications and scalable backend solutions that drive real-world impact</p>
+            <div class="hero-buttons">
+                <a href="#certificates" class="btn-primary">View My Work</a>
+                <a href="#contact" class="btn-secondary">Get in Touch</a>
+            </div>
         </div>
         <div class="scroll-indicator">
-            <span>Scroll Down</span>
-            <div class="scroll-arrow"></div>
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 5V19M12 19L5 12M12 19L19 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
         </div>
     </section>
 
     <!-- About Section -->
     <section id="about" class="about-section">
         <div class="container">
-            <h2 class="section-title slide-in">About This Portfolio</h2>
+            <h2 class="section-title slide-in">About Me</h2>
             <div class="about-content">
-                <p>Welcome to my certificate showcase! This portfolio represents my commitment to continuous learning and professional development. Each certificate demonstrates skills and knowledge acquired through various courses, workshops, and training programs.</p>
+                <p>I'm a passionate Backend Developer and AI/ML Engineer with expertise in building scalable applications and innovative AI solutions. This portfolio showcases my professional certifications and continuous learning journey in the field of technology and artificial intelligence.</p>
+                <p>Each certificate represents a milestone in my commitment to staying current with emerging technologies and best practices in software development.</p>
             </div>
         </div>
     </section>
@@ -36,8 +55,8 @@
     <!-- Certificates Section -->
     <section id="certificates" class="certificates-section">
         <div class="container">
-            <h2 class="section-title">My Certificates</h2>
-            <p class="section-subtitle">Click on any certificate to view it in full size</p>
+            <h2 class="section-title">Professional Achievements</h2>
+            <p class="section-subtitle">Click on any certificate to view details</p>
             
             <div class="certificates-grid">
                 <!-- Certificate Card 1 -->
@@ -184,8 +203,7 @@
     <!-- Footer -->
     <footer class="footer">
         <div class="container">
-            <p>&copy; 2025 Gaurav Patil. All rights reserved.</p>
-            <p class="footer-subtitle">Built with passion for continuous learning</p>
+            <p>&copy; 2025 Gaurav Patil - Designed with care, built with code</p>
         </div>
     </footer>
 

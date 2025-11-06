@@ -5,9 +5,11 @@
 /* CSS Variables */
 :root {
     --bg-primary: #FAF9F6;
+    --bg-secondary: #FFFFFF;
     --accent-orange: #CD7F5E;
     --accent-dark-orange: #B86F4E;
     --text-dark: #2C2C2C;
+    --text-medium: #4A4A4A;
     --text-light: #666666;
     --card-bg: #FFFFFF;
     --shadow-light: rgba(0, 0, 0, 0.08);
@@ -45,6 +47,61 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 /* ================================
+   NAVIGATION
+   ================================ */
+
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    background: rgba(250, 249, 246, 0.95);
+    backdrop-filter: blur(10px);
+    z-index: 1000;
+    padding: 1.5rem 0;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--text-dark);
+}
+
+.nav-menu {
+    display: flex;
+    list-style: none;
+    gap: 2.5rem;
+    align-items: center;
+}
+
+.nav-link {
+    color: var(--text-medium);
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 0.95rem;
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+    transition: var(--transition);
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: var(--text-dark);
+    background: rgba(0, 0, 0, 0.05);
+}
+
+/* ================================
    HERO SECTION
    ================================ */
 
@@ -54,84 +111,124 @@ h1, h2, h3, h4, h5, h6 {
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    background: var(--gradient-dark);
-    padding: 4rem 2rem;
+    background: var(--bg-primary);
+    padding: 8rem 2rem 4rem;
     position: relative;
     overflow: hidden;
 }
 
 .hero::before {
-    content: '';
+    content: 'GAURAV PATIL';
     position: absolute;
-    top: 0;
-    left: 0;
-    right: 0;
-    bottom: 0;
-    background: 
-        radial-gradient(circle at 20% 50%, rgba(205, 127, 94, 0.1) 0%, transparent 50%),
-        radial-gradient(circle at 80% 80%, rgba(205, 127, 94, 0.1) 0%, transparent 50%);
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: clamp(8rem, 20vw, 18rem);
+    font-weight: 700;
+    color: rgba(0, 0, 0, 0.02);
+    font-family: 'Space Grotesk', sans-serif;
+    white-space: nowrap;
     pointer-events: none;
+    z-index: 0;
 }
 
 .hero-content {
     text-align: center;
-    max-width: 800px;
+    max-width: 900px;
     z-index: 1;
 }
 
+.hero-greeting {
+    font-size: clamp(1.2rem, 3vw, 1.5rem);
+    color: var(--text-light);
+    margin-bottom: 1rem;
+    font-weight: 500;
+    letter-spacing: 0.05em;
+}
+
 .hero-title {
-    font-size: clamp(2.5rem, 8vw, 4.5rem);
-    color: #FFFFFF;
+    font-size: clamp(2rem, 6vw, 3.5rem);
+    color: var(--text-dark);
     margin-bottom: 1.5rem;
+    font-weight: 600;
+    line-height: 1.2;
+}
+
+.hero-title .highlight {
+    color: var(--text-dark);
     font-weight: 700;
 }
 
 .hero-description {
-    font-size: clamp(1rem, 3vw, 1.25rem);
-    color: rgba(255, 255, 255, 0.8);
-    margin-bottom: 2.5rem;
-    max-width: 600px;
+    font-size: clamp(1rem, 2.5vw, 1.25rem);
+    color: var(--text-light);
+    margin-bottom: 3rem;
+    max-width: 700px;
     margin-left: auto;
     margin-right: auto;
+    line-height: 1.7;
 }
 
-.cta-button {
+.hero-buttons {
+    display: flex;
+    gap: 1.5rem;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.btn-primary {
     display: inline-block;
     padding: 1rem 2.5rem;
-    background: var(--accent-orange);
+    background: var(--text-dark);
     color: #FFFFFF;
     text-decoration: none;
-    border-radius: var(--border-radius);
+    border-radius: 50px;
     font-weight: 600;
-    font-size: 1.1rem;
+    font-size: 1rem;
     transition: var(--transition);
-    box-shadow: 0 4px 15px rgba(205, 127, 94, 0.3);
+    border: 2px solid var(--text-dark);
 }
 
-.cta-button:hover {
-    background: var(--accent-dark-orange);
+.btn-primary:hover {
+    background: transparent;
+    color: var(--text-dark);
     transform: translateY(-2px);
-    box-shadow: 0 6px 25px rgba(205, 127, 94, 0.4);
+}
+
+.btn-secondary {
+    display: inline-block;
+    padding: 1rem 2.5rem;
+    background: transparent;
+    color: var(--text-dark);
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: 600;
+    font-size: 1rem;
+    transition: var(--transition);
+    border: 2px solid var(--text-dark);
+}
+
+.btn-secondary:hover {
+    background: var(--text-dark);
+    color: #FFFFFF;
+    transform: translateY(-2px);
 }
 
 .scroll-indicator {
     position: absolute;
-    bottom: 2rem;
+    bottom: 3rem;
     display: flex;
     flex-direction: column;
     align-items: center;
     gap: 0.5rem;
-    color: rgba(255, 255, 255, 0.6);
-    font-size: 0.875rem;
+    color: var(--text-light);
     animation: float 3s ease-in-out infinite;
 }
 
-.scroll-arrow {
+.scroll-indicator svg {
     width: 24px;
     height: 24px;
-    border-left: 2px solid var(--accent-orange);
-    border-bottom: 2px solid var(--accent-orange);
-    transform: rotate(-45deg);
+    color: var(--text-light);
 }
 
 @keyframes float {
@@ -341,15 +438,10 @@ h1, h2, h3, h4, h5, h6 {
    ================================ */
 
 .footer {
-    background: var(--gradient-dark);
-    color: rgba(255, 255, 255, 0.8);
+    background: var(--text-dark);
+    color: rgba(255, 255, 255, 0.7);
     text-align: center;
-    padding: 2rem;
-}
-
-.footer-subtitle {
-    margin-top: 0.5rem;
-    color: var(--accent-orange);
+    padding: 2.5rem 2rem;
     font-size: 0.9rem;
 }
 
